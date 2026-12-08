@@ -24,7 +24,7 @@ The Sales Trend Visual Story project focuses on analyzing large-scale sales tran
 - Created calculated fields and measures required for KPI tracking and trend analysis and also time-series visualizations to identify sales trends and seasonal patterns.
   
 ## Dashboard
-<a href=https://github.com/Deepan004-oss/Sales-Analysis-Tableau/blob/main/Tableau%20sales%20dashboard.png> </a>
+"C:\Users\LENOVO\Pictures\Screenshots\Tableau sales dashboard.png"
 
 ## Project insights
 - Evaluates total revenue and historical sales performance.
